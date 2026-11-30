@@ -4,10 +4,10 @@
  "publisher": "Eurostat",
  "title": "Net occupancy rate of bed-places and bedrooms, monthly (hotels)",
  "format": "jsonstat",
- "fetched_at": "2026-11-23T15:56:21+00:00",
+ "fetched_at": "2026-11-30T16:52:33+00:00",
  "http_status": 200,
  "content_type": "application/json",
- "bytes": 23468,
- "sha256": "ea9b7c3f0c6a6ea1a1c3393ab3914bd8c8e45ef766b13c468ff55bb4144f1769",
+ "bytes": 23360,
+ "sha256": "828e08b1266b7724e6ae9a6380979df1487033af313b3736524e92fc85220bb2",
  "body_file": "eurostat_tour_occ_mnor.body.json"
 }

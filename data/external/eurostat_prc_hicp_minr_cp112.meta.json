@@ -4,10 +4,10 @@
  "publisher": "Eurostat",
  "title": "HICP accommodation services (COICOP CP112), monthly annual rate of change",
  "format": "jsonstat",
- "fetched_at": "2026-11-30T16:52:40+00:00",
+ "fetched_at": "2026-12-07T16:57:14+00:00",
  "http_status": 200,
  "content_type": "application/json",
- "bytes": 17171,
- "sha256": "a78d7767f979feba51c20c3ec91871c68567048a897ff77995d08dd8be97c430",
+ "bytes": 17113,
+ "sha256": "772877ad9f3dcb34e45daafbb90e5fe9a01a6e8ffabc96f9dd52c1f01f05592a",
  "body_file": "eurostat_prc_hicp_minr_cp112.body.json"
 }

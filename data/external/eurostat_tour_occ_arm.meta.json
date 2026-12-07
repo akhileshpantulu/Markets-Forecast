@@ -4,10 +4,10 @@
  "publisher": "Eurostat",
  "title": "Arrivals at tourist accommodation establishments, monthly (hotels)",
  "format": "jsonstat",
- "fetched_at": "2026-11-30T16:52:32+00:00",
+ "fetched_at": "2026-12-07T16:57:01+00:00",
  "http_status": 200,
  "content_type": "application/json",
- "bytes": 38936,
- "sha256": "110df555dc5160bd8c7af0bb2df4c6de391c87147d00f6c006e0af2bfcab8873",
+ "bytes": 39156,
+ "sha256": "0622e78862b8cd68298d19a3965024a4a8a8c6435204ff2f09882e80ddb4a74a",
  "body_file": "eurostat_tour_occ_arm.body.json"
 }

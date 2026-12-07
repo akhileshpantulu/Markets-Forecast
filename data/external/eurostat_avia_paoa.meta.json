@@ -4,10 +4,10 @@
  "publisher": "Eurostat",
  "title": "Air passenger transport by reporting airport, monthly (passengers carried), incl. Paris CDG (FR_LFPG) and Orly (FR_LFPO)",
  "format": "jsonstat",
- "fetched_at": "2026-11-30T16:52:37+00:00",
+ "fetched_at": "2026-12-07T16:57:07+00:00",
  "http_status": 200,
  "content_type": "application/json",
  "bytes": 6891,
- "sha256": "cac7af0ca5511dcafff87e694af80d06371fd25300077cd4315bd8ec69f6c740",
+ "sha256": "0170d258e7e57add027ec51196c4c9d2d7fef83d3daa4562de5acdcb197d0b74",
  "body_file": "eurostat_avia_paoa.body.json"
 }

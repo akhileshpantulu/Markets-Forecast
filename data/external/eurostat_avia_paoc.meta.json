@@ -4,7 +4,7 @@
  "publisher": "Eurostat",
  "title": "Air passenger transport by reporting country, monthly (total and extra-EU)",
  "format": "jsonstat",
- "fetched_at": "2026-12-07T16:57:08+00:00",
+ "fetched_at": "2026-12-14T22:31:10+00:00",
  "http_status": 200,
  "content_type": "application/json",
  "bytes": 6629,

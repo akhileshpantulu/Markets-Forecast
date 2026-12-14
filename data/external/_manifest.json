@@ -1,106 +1,107 @@
 {
- "run_at": "2026-12-07T16:57:27+00:00",
+ "run_at": "2026-12-14T22:31:36+00:00",
  "results": [
   {
    "id": "eurostat_tour_occ_nim",
    "ok": true,
    "bytes": 40287,
-   "fetched_at": "2026-12-07T16:57:00+00:00"
+   "fetched_at": "2026-12-14T22:31:04+00:00"
   },
   {
    "id": "eurostat_tour_occ_arm",
    "ok": true,
    "bytes": 39156,
-   "fetched_at": "2026-12-07T16:57:01+00:00"
+   "fetched_at": "2026-12-14T22:31:05+00:00"
   },
   {
    "id": "eurostat_tour_occ_mnor",
    "ok": true,
    "bytes": 23473,
-   "fetched_at": "2026-12-07T16:57:02+00:00"
+   "fetched_at": "2026-12-14T22:31:06+00:00"
   },
   {
    "id": "eurostat_tour_occ_ninc",
    "ok": true,
    "bytes": 510191,
-   "fetched_at": "2026-12-07T16:57:04+00:00"
+   "fetched_at": "2026-12-14T22:31:07+00:00"
   },
   {
    "id": "eurostat_tour_ce_oarc",
    "ok": true,
    "bytes": 182838,
-   "fetched_at": "2026-12-07T16:57:06+00:00"
+   "fetched_at": "2026-12-14T22:31:09+00:00"
   },
   {
    "id": "eurostat_avia_paoa",
    "ok": true,
    "bytes": 6891,
-   "fetched_at": "2026-12-07T16:57:07+00:00"
+   "fetched_at": "2026-12-14T22:31:09+00:00"
   },
   {
    "id": "eurostat_avia_paoc",
    "ok": true,
    "bytes": 6629,
-   "fetched_at": "2026-12-07T16:57:08+00:00"
+   "fetched_at": "2026-12-14T22:31:10+00:00"
   },
   {
    "id": "eurostat_avia_paoac",
    "ok": true,
    "bytes": 199311,
-   "fetched_at": "2026-12-07T16:57:13+00:00"
+   "fetched_at": "2026-12-14T22:31:11+00:00"
   },
   {
    "id": "eurostat_prc_hicp_minr_cp112",
    "ok": true,
    "bytes": 17113,
-   "fetched_at": "2026-12-07T16:57:14+00:00"
+   "fetched_at": "2026-12-14T22:31:11+00:00"
   },
   {
    "id": "imf_ngdp_rpch",
    "ok": true,
    "bytes": 121784,
-   "fetched_at": "2026-12-07T16:57:14+00:00"
+   "fetched_at": "2026-12-14T22:31:12+00:00"
   },
   {
    "id": "imf_pcpipch",
    "ok": true,
    "bytes": 121340,
-   "fetched_at": "2026-12-07T16:57:15+00:00"
+   "fetched_at": "2026-12-14T22:31:13+00:00"
   },
   {
    "id": "imf_pcpipch_long",
    "ok": true,
    "bytes": 121340,
-   "fetched_at": "2026-12-07T16:57:15+00:00"
+   "fetched_at": "2026-12-14T22:31:13+00:00"
   },
   {
    "id": "imf_indicators",
    "ok": true,
    "bytes": 48417,
-   "fetched_at": "2026-12-07T16:57:15+00:00"
+   "fetched_at": "2026-12-14T22:31:14+00:00"
   },
   {
    "id": "ecb_exr_monthly",
-   "ok": false,
-   "error": "HTTPError 503: <html lang=\"en\"><head><title>European Central Bank</title><style type=\"text/css\"> body{ font-family: \"Droid Sans\", sans-serif; margin:0; padding:0; background-color: #9099ab; text-align: center; } h1{  font-size:38px; font-weight: normal; color:#003299; }  @media screen and (max-width: 480px) { h1{ font-size: 30px; } }  p { font-size: 15px; line-height: 20px; color: #333; margin-bottom: 20px; }  p.signature{ font-style: italic; color:#DF0101; }  .centredFrame { margin: 0 auto; text-align: center"
+   "ok": true,
+   "bytes": 270505,
+   "fetched_at": "2026-12-14T22:31:16+00:00"
   },
   {
    "id": "ine_2058",
    "ok": true,
    "bytes": 441243,
-   "fetched_at": "2026-12-07T16:57:19+00:00"
+   "fetched_at": "2026-12-14T22:31:20+00:00"
   },
   {
    "id": "ine_2059",
    "ok": true,
    "bytes": 2041648,
-   "fetched_at": "2026-12-07T16:57:23+00:00"
+   "fetched_at": "2026-12-14T22:31:29+00:00"
   },
   {
    "id": "ine_46298",
    "ok": true,
    "bytes": 1914750,
-   "fetched_at": "2026-12-07T16:57:27+00:00"
+   "fetched_at": "2026-12-14T22:31:36+00:00"
   }
  ]
 }
